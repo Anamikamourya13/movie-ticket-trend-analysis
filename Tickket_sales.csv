@@ -1,0 +1,16 @@
+Movie_Name,Day,Show_Time,Ticket_Price,Tickets_Sold,Revenue
+Avengers,Friday,Evening,250,180,45000
+Avengers,Saturday,Night,250,220,55000
+Avengers,Sunday,Evening,250,200,50000
+Inception,Friday,Night,200,150,30000
+Inception,Saturday,Evening,200,180,36000
+Inception,Sunday,Night,200,170,34000
+KGF,Friday,Evening,180,210,37800
+KGF,Saturday,Night,180,260,46800
+KGF,Sunday,Evening,180,240,43200
+RRR,Friday,Night,220,230,50600
+RRR,Saturday,Evening,220,280,61600
+RRR,Sunday,Night,220,260,57200
+Pathaan,Friday,Evening,200,190,38000
+Pathaan,Saturday,Night,200,240,48000
+Pathaan,Sunday,Evening,200,220,44000
